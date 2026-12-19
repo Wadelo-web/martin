@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masaba Martin | Electrical Engineer, Man of Faith & Family</title>
+  <!-- Tailwind CSS via CDN (works immediately on your laptop and GitHub Pages) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#06111c',
+              900: '#0a1c2e',
+              800: '#102a43',
+              700: '#1e3a5f',
+            },
+            mtn: {
+              gold: '#FFCC00',
+              amber: '#E6B800',
+              light: '#FFF7D6',
+            },
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .circuit-bg {
+      background-color: #06111c;
+      background-image:
+        radial-gradient(circle at 18% 22%, rgba(255, 204, 0, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 82% 78%, rgba(30, 58, 95, 0.45) 0%, transparent 50%),
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-mtn-gold selection:text-navy-950">
+
+  <!-- Navigation Bar -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-navy-950/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-2.5 group">
+        <span class="w-9 h-9 rounded-lg bg-mtn-gold text-navy-950 font-serif font-bold text-lg flex items-center justify-center shadow-md group-hover:scale-105 transition">
+          MM
+        </span>
+        <span class="text-white font-semibold tracking-wide text-sm sm:text-base">
+          Masaba <span class="text-mtn-gold">Martin</span>
+        </span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#about" class="hover:text-mtn-gold transition">About</a>
+        <a href="#career" class="hover:text-mtn-gold transition">Career at MTN</a>
+        <a href="#education" class="hover:text-mtn-gold transition">Education</a>
+        <a href="#pillars" class="hover:text-mtn-gold transition">Faith &amp; Family</a>
+        <a href="#tributes" class="px-4 py-2 rounded-full bg-mtn-gold text-navy-950 font-semibold hover:bg-mtn-amber transition">
+          Leave a Tribute
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" aria-label="Toggle Menu" class="md:hidden text-slate-200 hover:text-mtn-gold focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-b border-white/10 px-6 py-4 space-y-3 text-sm text-slate-200">
+      <a href="#about" class="block py-1 hover:text-mtn-gold">About</a>
+      <a href="#career" class="block py-1 hover:text-mtn-gold">Career at MTN</a>
+      <a href="#education" class="block py-1 hover:text-mtn-gold">Education</a>
+      <a href="#pillars" class="block py-1 hover:text-mtn-gold">Faith &amp; Family</a>
+      <a href="#tributes" class="block py-2 text-center rounded-lg bg-mtn-gold text-navy-950 font-semibold">Leave a Tribute</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="circuit-bg text-white pt-28 pb-20 md:pt-36 md:pb-28 relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid md:grid-cols-12 gap-12 items-center">
+      <!-- Intro Copy -->
+      <div class="md:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-mtn-gold/30 text-mtn-gold text-xs font-semibold uppercase tracking-wider">
+          <span class="w-2 h-2 rounded-full bg-mtn-gold animate-pulse"></span>
+          Electrical Engineer &bull; MTN &bull; Devout Catholic
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
+          Masaba <span class="text-mtn-gold">Martin</span>
+        </h1>
+
+        <p class="text-slate-300 text-lg sm:text-xl leading-relaxed max-w-2xl">
+          An accomplished Electrical Engineer powering connectivity at MTN, a tall and dignified gentleman of striking grace, a faithful servant of God, and a pillar of love for his family.
+        </p>
+
+        <div class="flex flex-wrap gap-4 pt-2">
+          <a href="#about" class="px-6 py-3.5 rounded-xl bg-mtn-gold text-navy-950 font-bold text-sm hover:bg-mtn-amber transition shadow-lg shadow-mtn-gold/20">
+            Explore His Story
+          </a>
+          <a href="#tributes" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-sm transition">
+            Sign Family Tribute Wall
+          </a>
+        </div>
+
+        <!-- Key Highlights Bar -->
+        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-lg">
+          <div>
+            <p class="text-mtn-gold font-bold text-lg sm:text-xl">MTN</p>
+            <p class="text-slate-400 text-xs sm:text-sm">Electrical Engineer</p>
+          </div>
+          <div>
+            <p class="text-mtn-gold font-bold text-lg sm:text-xl">Namugongo</p>
+            <p class="text-slate-400 text-xs sm:text-sm">UMSSN Alumnus</p>
+          </div>
+          <div>
+            <p class="text-mtn-gold font-bold text-lg sm:text-xl">Faith &amp; Kin</p>
+            <p class="text-slate-400 text-xs sm:text-sm">Catholic &amp; Family Man</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Portrait Card -->
+      <div class="md:col-span-5 flex justify-center">
+        <div class="relative w-full max-w-sm">
+          <!-- Decorative Gold Glow Frame -->
+          <div class="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-mtn-gold/50 via-transparent to-blue-400/30 blur-lg"></div>
+          <div class="relative rounded-3xl bg-navy-900 border border-white/15 p-4 shadow-2xl">
+            <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-navy-800 relative flex items-center justify-center">
+              <!-- Place a photo named martin.jpg in the same folder as index.html -->
+              <img
+                src="martin.jpg"
+                alt="Portrait of Masaba Martin"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; document.getElementById('portrait-fallback').classList.remove('hidden');"
+              />
+              <!-- Clean Fallback if martin.jpg is not added yet -->
+              <div id="portrait-fallback" class="hidden flex-col items-center justify-center text-center p-6 space-y-3">
+                <div class="w-24 h-24 rounded-full bg-mtn-gold/20 border-2 border-mtn-gold flex items-center justify-center text-mtn-gold font-serif text-3xl font-bold">
+                  MM
+                </div>
+                <p class="font-serif text-xl font-bold text-white">Masaba Martin</p>
+                <p class="text-xs text-slate-400 max-w-xs">
+                  Add a photo named <code class="text-mtn-gold">martin.jpg</code> in the same folder as <code class="text-mtn-gold">index.html</code> to display his portrait here.
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-4 flex items-center justify-between px-1">
+              <div>
+                <p class="font-serif font-bold text-white text-lg">Eng. Masaba Martin</p>
+                <p class="text-xs text-slate-400">Strength, Grace &amp; Purpose</p>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-mtn-gold/15 text-mtn-gold text-xs font-semibold">
+                Brother &amp; Role Model
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 sm:py-24 bg-white">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-600">The Man Behind The Title</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-950 mt-2">
+          A Tall Presence, A Noble Heart
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-12 gap-10 items-center">
+        <div class="md:col-span-7 space-y-5 text-slate-600 text-base sm:text-lg leading-relaxed">
+          <p>
+            <strong class="text-navy-950">Masaba Martin</strong> is a man whose presence commands quiet respect wherever he walks. Tall, dark-skinned, and strikingly handsome, he carries himself with a rare combination of confidence, humility, and warmth that puts everyone around him at ease.
+          </p>
+          <p>
+            Beyond his sharp intellect as an <strong class="text-navy-950">Electrical Engineer</strong>, Martin is defined by what matters most to him: his deep devotion to <strong class="text-navy-950">God</strong> through his Catholic faith, and his unwavering love for his <strong class="text-navy-950">family</strong>.
+          </p>
+          <p>
+            To those who call him brother, son, colleague, or friend, Martin is a steady anchor—generous with his wisdom, grounded in integrity, and tireless in building a better future for the people he loves.
+          </p>
+        </div>
+
+        <!-- Character Highlights Card -->
+        <div class="md:col-span-5 bg-slate-50 border border-slate-200/80 rounded-2xl p-6 sm:p-7 space-y-5 shadow-sm">
+          <h3 class="font-serif text-xl font-bold text-navy-950">Defining Qualities</h3>
+          <ul class="space-y-4 text-sm sm:text-base">
+            <li class="flex items-start gap-3">
+              <span class="mt-1 w-6 h-6 rounded-full bg-mtn-gold text-navy-950 flex items-center justify-center font-bold text-xs shrink-0">&#10003;</span>
+              <div>
+                <p class="font-semibold text-navy-950">Dignified Stature &amp; Charisma</p>
+                <p class="text-slate-600 text-sm">Tall, handsome, and distinguished—marked by natural poise and kindness.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-1 w-6 h-6 rounded-full bg-mtn-gold text-navy-950 flex items-center justify-center font-bold text-xs shrink-0">&#10003;</span>
+              <div>
+                <p class="font-semibold text-navy-950">Engineering Precision</p>
+                <p class="text-slate-600 text-sm">Dedicated to excellence in electrical systems and telecommunications infrastructure.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-1 w-6 h-6 rounded-full bg-mtn-gold text-navy-950 flex items-center justify-center font-bold text-xs shrink-0">&#10003;</span>
+              <div>
+                <p class="font-semibold text-navy-950">Unshakable Catholic Faith</p>
+                <p class="text-slate-600 text-sm">Guided daily by prayer, gratitude, and love for God.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-1 w-6 h-6 rounded-full bg-mtn-gold text-navy-950 flex items-center justify-center font-bold text-xs shrink-0">&#10003;</span>
+              <div>
+                <p class="font-semibold text-navy-950">Devoted Family Pillar</p>
+                <p class="text-slate-600 text-sm">Always present, supportive, and fiercely protective of his loved ones.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Career at MTN Section -->
+  <section id="career" class="py-20 sm:py-24 bg-navy-950 text-white">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-mtn-gold">Professional Excellence</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2">
+            Electrical Engineer at <span class="text-mtn-gold">MTN</span>
+          </h2>
+        </div>
+        <p class="text-slate-300 max-w-md text-sm sm:text-base">
+          Keeping communities connected through reliable power engineering, technical mastery, and dedicated service.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="rounded-2xl bg-navy-900/90 border border-white/10 p-7 hover:border-mtn-gold/50 transition">
+          <div class="w-12 h-12 rounded-xl bg-mtn-gold/15 text-mtn-gold flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold mb-2">Power &amp; Infrastructure</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Ensuring stable electrical power systems that keep vital telecommunications networks operating reliably every single day.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="rounded-2xl bg-navy-900/90 border border-white/10 p-7 hover:border-mtn-gold/50 transition">
+          <div class="w-12 h-12 rounded-xl bg-mtn-gold/15 text-mtn-gold flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0" />
+            </svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold mb-2">Connecting People</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Contributing his engineering expertise at MTN to bridge distances, empower businesses, and keep families connected across the nation.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="rounded-2xl bg-navy-900/90 border border-white/10 p-7 hover:border-mtn-gold/50 transition">
+          <div class="w-12 h-12 rounded-xl bg-mtn-gold/15 text-mtn-gold flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold mb-2">Discipline &amp; Integrity</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Known by peers for his calm problem-solving under pressure, strong work ethic, and commitment to doing every job right.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Timeline Section -->
+  <section id="education" class="py-20 sm:py-24 bg-slate-50">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Academic Foundation</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-950 mt-2">
+          Educational Journey
+        </h2>
+        <p class="text-slate-600 mt-3 text-sm sm:text-base">
+          Every stage of Martin's schooling shaped his intellect, discipline, and Christian values.
+        </p>
+      </div>
+
+      <!-- Vertical Timeline -->
+      <div class="relative border-l-2 border-navy-800/20 ml-4 sm:ml-8 space-y-10">
+        <!-- Milestone 1: A-Level -->
+        <div class="relative pl-8 sm:pl-12">
+          <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-mtn-gold border-4 border-white shadow"></span>
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-sm">
+            <span class="inline-block px-3 py-1 rounded-full bg-navy-900 text-mtn-gold text-xs font-semibold mb-3">
+              Advanced Level (A-Level)
+            </span>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-navy-950">
+              Uganda Martyrs Secondary School Namugongo
+            </h3>
+            <p class="text-slate-600 mt-2 text-sm sm:text-base leading-relaxed">
+              Completed his A-Level studies at one of Uganda's premier academic institutions—a school renowned for academic excellence, leadership, and deep Catholic heritage, preparing him directly for his engineering path.
+            </p>
+          </div>
+        </div>
+
+        <!-- Milestone 2: O-Level -->
+        <div class="relative pl-8 sm:pl-12">
+          <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-navy-900 border-4 border-white shadow"></span>
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-sm">
+            <span class="inline-block px-3 py-1 rounded-full bg-slate-100 text-navy-900 text-xs font-semibold mb-3">
+              Ordinary Level (O-Level)
+            </span>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-navy-950">
+              Seeta High School
+            </h3>
+            <p class="text-slate-600 mt-2 text-sm sm:text-base leading-relaxed">
+              Honed his analytical abilities, scientific curiosity, and personal character during his formative secondary school years at Seeta High School.
+            </p>
+          </div>
+        </div>
+
+        <!-- Milestone 3: Primary -->
+        <div class="relative pl-8 sm:pl-12">
+          <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-navy-900 border-4 border-white shadow"></span>
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-sm">
+            <span class="inline-block px-3 py-1 rounded-full bg-slate-100 text-navy-900 text-xs font-semibold mb-3">
+              Primary Education
+            </span>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-navy-950">
+              Kireka Grammar Primary School
+            </h3>
+            <p class="text-slate-600 mt-2 text-sm sm:text-base leading-relaxed">
+              Laid the earliest foundations of curiosity, reading, respect, and lifelong learning at Kireka Grammar Junior School.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Faith & Family Pillars Section -->
+  <section id="pillars" class="py-20 sm:py-24 bg-white border-t border-slate-100">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-600">  </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-950 mt-2">
+          
